@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chatbot Perangkum Research Gap Jurnal</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">RG</div>
+      <div>
+        <div class="brand-title">Chatbot Perangkum Research Gap Jurnal</div>
+        <div class="brand-sub">RAG + Hybrid Search</div>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="docs" role="tab">Dokumen <span class="count" id="docCount">0</span></button>
+      <button class="tab" data-tab="history" role="tab">Riwayat <span class="count" id="historyCount">0</span></button>
+    </div>
+
+    <!-- tab dokumen -->
+    <section class="panel" id="panel-docs">
+      <label id="dropzone" class="dropzone" for="fileInput">
+        <input type="file" id="fileInput" accept="application/pdf" multiple hidden />
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+        <span><b>Pilih PDF</b> atau seret ke sini</span>
+        <small>Bisa banyak berkas sekaligus</small>
+      </label>
+      <div id="uploadInfo" class="upload-info" hidden></div>
+
+      <div class="list-head">
+        <label class="check-all"><input type="checkbox" id="selectAll" checked /> Pilih semua</label>
+        <span class="muted small" id="selectedInfo"></span>
+      </div>
+      <ul id="docList" class="doc-list"></ul>
+      <p id="docEmpty" class="empty">Belum ada dokumen. Unggah jurnal PDF untuk memulai.</p>
+
+      <div class="index-card" id="indexCard">
+        <div class="index-top">
+          <b>Index pencarian</b>
+          <span class="badge gray" id="indexBadge">Belum dibangun</span>
+        </div>
+        <div class="small muted" id="indexInfo">Unggah dokumen lalu bangun index.</div>
+        <div class="bar" id="indexBarWrap" hidden><span id="indexBar"></span></div>
+        <button class="btn primary block" id="indexBtn" disabled>Bangun Index</button>
+      </div>
+    </section>
+
+    <!-- tab riwayat -->
+    <section class="panel" id="panel-history" hidden>
+      <input type="search" id="historySearch" class="search" placeholder="Cari di riwayat..." />
+      <ul id="historyList" class="history-list"></ul>
+      <p id="historyEmpty" class="empty">Belum ada riwayat analisis.</p>
+    </section>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu" id="menuBtn" aria-label="Menu">&#9776;</button>
+      <div class="grow"></div>
+      <span class="status-pill" id="modelPill"><i></i><span id="modelText">Memuat model...</span></span>
+      <button class="btn ghost" id="newBtn">+ Analisis baru</button>
+    </header>
+
+    <div class="thread" id="thread">
+      <div class="hero" id="hero">
+        <h1>Temukan research gap dari jurnal Anda</h1>
+        <p class="muted">Unggah jurnal, bangun index, lalu ajukan pertanyaan. Setiap jawaban disertai sumber yang bisa ditelusuri.</p>
+        <div class="steps">
+          <div class="step-card" id="step1"><b>1</b><span>Unggah PDF</span></div>
+          <div class="step-card" id="step2"><b>2</b><span>Bangun index</span></div>
+          <div class="step-card" id="step3"><b>3</b><span>Ajukan pertanyaan</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="composer-wrap">
+      <div class="composer">
+        <div class="chips" id="chips">
+          <button class="chip" id="paperReview" data-q="Jelaskan metode, kesimpulan, dan keterbatasan setiap jurnal. Usulkan penelitian lanjutan atau perbandingan metode yang sesuai.">Analisis per jurnal</button>
+          <button class="chip" data-q="Identifikasi dan rangkum research gap dari jurnal-jurnal ini.">Research gap</button>
+          <button class="chip" data-q="Rangkum metode dan dataset yang digunakan pada setiap jurnal.">Metode &amp; dataset</button>
+          <button class="chip" data-q="Sebutkan keterbatasan penelitian yang dinyatakan pada setiap jurnal.">Keterbatasan</button>
+          <button class="chip" data-q="Berikan saran penelitian lanjutan berdasarkan temuan dan keterbatasan jurnal-jurnal ini.">Saran lanjutan</button>
+        </div>
+        <textarea id="queryInput" rows="2" maxlength="1500" placeholder="Tulis instruksi analisis... (Enter untuk kirim, Shift+Enter baris baru)"></textarea>
+        <div class="composer-row">
+          <button class="link-btn" id="settingsBtn">Pengaturan</button>
+          <span class="muted small" id="scopeInfo"></span>
+          <div class="grow"></div>
+          <button class="btn primary" id="sendBtn" disabled>Kirim</button>
+          <button class="btn danger" id="stopBtn" hidden>Berhenti</button>
+        </div>
+        <div class="settings" id="settings" hidden>
+          <label>Jumlah chunk (analisis per jurnal memakai hingga 3 per paper)
+            <input type="number" id="setTopK" min="1" max="30" value="10" />
+          </label>
+          <label>Maks. token jawaban (per bagian untuk analisis per jurnal)
+            <input type="number" id="setTokens" min="100" max="2000" step="100" value="900" />
+          </label>
+          <label class="inline"><input type="checkbox" id="setBalance" />
+            Seimbangkan antar jurnal <span class="muted small">(maks. 3 chunk per jurnal)</span>
+          </label>
+        </div>
+      </div>
+      <div class="foot muted small">Jawaban dihasilkan model lokal dan perlu diverifikasi pada jurnal aslinya.</div>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/static/script.js"></script>
+</body>
+</html>

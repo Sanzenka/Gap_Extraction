@@ -1,0 +1,3 @@
+sebelum,sesudah,delta nDCG@10,CI95 bawah,CI95 atas,n query,signifikan
+Hybrid (tanpa reranker),Hybrid + reranker fine-tuned,0.07120568082573207,0.011192156684153378,0.1297027137090269,214,True
+Hybrid + reranker pretrained,Hybrid + reranker fine-tuned,0.036089097368314185,-0.0024275092063813643,0.07161833831451983,214,False

@@ -1,0 +1,8 @@
+# Dependensi tambahan untuk notebook di folder training/
+-r requirements.txt
+datasets==2.21.0
+matplotlib
+pandas
+jupyter
+ipykernel
+tabulate
