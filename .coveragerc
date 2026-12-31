@@ -1,0 +1,16 @@
+[run]
+source = .
+branch = True
+omit =
+    tests/*
+    testkit.py
+    run_blackbox_tests.py
+    ukur_kinerja.py
+    venv/*
+    .venv/*
+
+[report]
+show_missing = True
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
