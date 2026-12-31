@@ -1,0 +1,363 @@
+﻿id,instruksi,dokumen,jawaban_A,jawaban_B,kelengkapan_A,ketepatan_A,kegunaan_A,kelengkapan_B,ketepatan_B,kegunaan_B
+146_trianto_2023_klasifikasi_opini_terhadap_res_e1,Berikan saran penelitian lanjutan berdasarkan temuan dan keterbatasan pada jurnal-jurnal ini.,146_trianto_2023_klasifikasi_opini_terhadap_res.pdf,"## Ringkasan
+Jurnal ini menggunakan algoritma decision tree untuk klasifikasi opini terhadap fenomena resesi di tahun 2023. Hasil penelitian menunjukkan bahwa masyarakat Indonesia secara umum memiliki opini yang positif terhadap fenomena tersebut, dengan tingkat akurasi mencapai 89,86%.
+
+## Research Gap per Jurnal
+- **146_trianto_2023_klasifikasi_opini_terhadap_res.pdf**: Jurnal ini hanya menggunakan satu algoritma (decision tree) dan data Twitter. Penelitian lanjut dapat menggunakan algoritma lain seperti KNN, Random Forest, atau Naïve Bayes untuk membandingkan performa mereka. Selain itu, penelitian dapat menggunakan data dari media sosial lain seperti Facebook dan Instagram untuk meningkatkan keakuratan prediksi.
+
+## Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang menggunakan metode yang berbeda dan data dari platform media sosial lain. Selain itu, penelitian juga perlu mempertimbangkan faktor-faktor eksternal lain yang dapat mempengaruhi opini publik, seperti kebijakan pemerintah dan kondisi ekonomi global.
+
+## Saran Penelitian Lanjutan
+1. **Menggunakan Metode yang Berbeda**: Penelitian dapat menggunakan algoritma machine learning lain seperti KNN, Random Forest, atau Naïve Bayes untuk membandingkan performa mereka. Dengan demikian, dapat diperoleh hasil yang lebih baik dan lebih komprehensif.
+   
+2. **Menggunakan Data dari Media Sosial Lain**: Penelitian dapat menggunakan data dari platform media sosial lain seperti Facebook dan Instagram untuk mendapatkan gambaran yang lebih luas tentang opini publik. Ini akan membantu dalam memahami bagaimana masyarakat bereaksi terhadap fenomena resesi dari perspektif yang berbeda.
+
+3. **Mengkaji Faktor Eksternal**: Penelitian dapat mempertimbangkan faktor-faktor eksternal lain seperti kebijakan pemerintah dan kondisi ekonomi global untuk memahami lebih jauh dampak resesi terhadap masyarakat.","## Ringkasan
+Jurnal ini melakukan klasifikasi opini terhadap fenomena resesi di tahun 2023 menggunakan algoritma decision tree. Hasil penelitian menunjukkan bahwa masyarakat Indonesia secara umum memiliki opini positif terhadap fenomena resesi, dengan tingkat akurasi yang cukup baik.
+
+### Research Gap per Jurnal
+- **146_trianto_2023_klasifikasi_opini_terhadap_res.pdf**: Keterbatasan utama adalah penelitian hanya menggunakan satu algoritma (decision tree) dan data Twitter. Penelitian juga belum mencakup data dari platform media sosial lain seperti Facebook dan Instagram.
+
+### Research Gap Lintas Jurnal
+Dalam literatur, penelitian serupa cenderung menggunakan lebih dari satu algoritma untuk klasifikasi opini, serta biasanya mencakup data dari berbagai platform media sosial. Selain itu, penelitian sering kali juga mencakup analisis ekstensif terhadap kata kunci yang relevan dengan fenomena resesi.
+
+### Saran Penelitian Lanjutan
+1. **Menggunakan Algoritma Berbeda**: Penelitian dapat dilakukan dengan menggunakan algoritma berbeda seperti KNN, Random Forest, dan Naive Bayes untuk membandingkan performa mereka dalam klasifikasi opini.
+2. **Mengumpulkan Data dari Platform Media Sosial Lain**: Penelitian dapat dilakukan dengan memperluas sampel data dari platform media sosial lain seperti Facebook dan Instagram untuk mendapatkan gambaran yang lebih luas tentang opini masyarakat.
+3. **Analisis Ekstensif Terhadap Kata Kunci**: Penelitian dapat dilakukan dengan melakukan analisis lebih mendalam terhadap kata kunci yang relevan dengan fenomena resesi, termasuk pengujian signifikansi kata-kata tersebut dalam konteks opini masyarakat.",,,,,,
+069_atmaja_2023_penerapan_metode_prototype_pad_e1,Sebutkan keterbatasan penelitian yang dinyatakan pada setiap jurnal.,069_atmaja_2023_penerapan_metode_prototype_pad.pdf,"### Dokumen: 069_atmaja_2023_penerapan_metode_prototype_pad.pdf
+
+#### Ringkasan
+Penelitian ini fokus pada pengujian sistem informasi pengaduan masyarakat menggunakan metode prototype. Tujuannya adalah untuk memvisualisasikan bagaimana sistem akan bekerja tanpa perlu mengalami tahap pengkodean.
+
+#### Research Gap per Jurnal
+- **069_atmaja_2023_penerapan_metode_prototype_pad.pdf**: Pengguna kesulitan dalam melakukan pengaduan karena masih menggunakan metode konvensional. Selain itu, sistem belum dapat menampilkan komentar dan kemajuan pengaduan secara real-time.
+
+#### Research Gap Lintas Jurnal
+- **Tidak ditemukan** penelitian lain yang menjelaskan detail tentang kesulitan pengguna dalam melakukan pengaduan secara konvensional.
+- **Tidak ditemukan** penelitian lain yang fokus pada penambahan fitur komentar dan kemajuan pengaduan dalam sistem informasi pengaduan.
+
+#### Saran Penelitian Lanjutan
+1. **Mengembangkan Fitur Komentar Real-Time**: Penelitian dapat dilanjutkan dengan memperkenalkan fitur komentar real-time yang memungkinkan pengguna untuk memberikan komentar pada pengaduan mereka dan melihat kemajuan pengaduan secara real-time.
+2. **Peningkatan Kemudahan Penggunaan**: Penelitian dapat dilanjutkan dengan memperbaiki kesulitan pengguna dalam melakukan pengaduan, misalnya dengan memperbaiki proses login dan melihat detail pengaduan.
+3. **Analisis Penggunaan**: Penelitian dapat dilanjutkan dengan melakukan analisis lebih lanjut tentang bagaimana pengguna menggunakan sistem informasi pengaduan, serta apa yang perlu ditingkatkan untuk meningkatkan efektivitas sistem.","### Dokumen: 069_atmaja_2023_penerapan_metode_prototype_pad.pdf
+
+#### Ringkasan
+Jurnal ini membahas tentang penerapan metode prototipe dalam pembuatan sistem informasi pengaduan masyarakat. Fokus utamanya adalah pada pengalaman pengguna dan instansi yang berkaitan dengan sistem tersebut.
+
+#### Research Gap per Jurnal
+- **069_atmaja_2023_penerapan_metode_prototype_pad.pdf**: Keterbatasan penelitian yang dinyatakan adalah bahwa pengaduan pengguna masih dilakukan secara konvensional, sehingga mungkin tidak direspon dan tidak efektif. Selain itu, sistem informasi pengaduan belum mencakup semua aspek yang diperlukan oleh pengaduan, seperti penambahan fitur untuk menampilkan komentar pengaduan dan notifikasi pengaduan dari admin.
+
+#### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah bahwa penelitian sering kali fokus pada aspek teknis sistem informasi pengaduan, namun kurang memperhatikan aspek penggunaan langsung dari sistem tersebut. Selain itu, penelitian juga cenderung memfokuskan pada aspek teknis dan tidak cukup memperhatikan aspek psikologis pengguna, seperti dampak penggunaan sistem informasi pengaduan terhadap pengaduan pengguna.
+
+#### Saran Penelitian Lanjutan
+1. **Mengkaji Aspek Psikologis Pengguna**: Penelitian lanjutan dapat memperhatikan bagaimana pengguna merasa terbantu dengan adanya sistem informasi pengaduan ini. Studi lebih lanjut dapat dilakukan untuk memahami dampak psikologis pengguna terhadap sistem informasi pengaduan.
+2. **Mengembangkan Fitur Komunikasi**: Penelitian dapat dilanjutkan dengan menambahkan fitur komunikasi antara pengaduan pengguna dan instansi yang berkaitan. Ini dapat meningkatkan efektivitas sistem informasi pengaduan.
+3. **Mengkaji Aspek Teknis**: Penelitian lanjutan dapat fokus pada aspek teknis sistem informasi pengaduan, termasuk pemrosesan data, keamanan, dan performa sistem. Hal ini penting untuk memastikan bahwa sistem informasi pengaduan berjalan dengan baik dan aman.",,,,,,
+054_amrizal_2018_penerapan_metode_term_frequenc_e2,Analisis celah penelitian (research gap) pada jurnal berikut.,054_amrizal_2018_penerapan_metode_term_frequenc.pdf,"## Ringkasan
+Jurnal ini membahas tentang implementasi metode term frequency-inverse document frequency (TF-IDF) dalam pemrosesan teks, dengan fokus pada proses stopword removal dan stemming. Jurnal ini juga mencakup penjelasan tentang algoritma stemming Nazief & Hasil serta penggunaan array stoplist dalam proses filtering dan stemming.
+
+### Research Gap per Jurnal
+**054_amrizal_2mlp_2018_penerapan_metode_term_frequenc.pdf**
+- Masih kurangnya pemahaman tentang efektivitas algoritma stemming Nazief & Hasil dalam pemrosesan teks secara spesifik.
+- Perlu lebih banyak penelitian tentang dampak penggunaan array stoplist dalam proses filtering dan stemming.
+
+### Research Gap Lintas Jurnal
+Dalam literatur, masih kurangnya pemahaman tentang efektivitas algoritma stemming yang berbeda dalam pemrosesan teks, serta bagaimana penggunaan array stoplist dapat mempengaruhi hasil filtering dan stemming. Selain itu, masih rendahnya pemahaman tentang bagaimana TF-IDF dapat digunakan dalam proses stemming dan pembobotan kata.
+
+### Saran Penelitian Lanjutan
+1. **Pemilihan Algoritma Stemming:** Penelitian dapat dilakukan untuk membandingkan efektivitas algoritma stemming Nazief & Hasil dengan algoritma stemming lainnya dalam pemrosesan teks.
+2. **Pengaruh Array Stoplist:** Studi dapat dilakukan untuk memahami bagaimana penggunaan array stoplist dapat mempengaruhi hasil filtering dan stemming, serta bagaimana ini dapat mempengaruhi hasil TF-IDF.
+3. **Penggunaan TF-IDF dalam Stemming:** Penelitian dapat dilakukan untuk memahami bagaimana TF-IDF dapat digunakan dalam proses stemming dan pembobotan kata, serta bagaimana ini dapat mempengaruhi akurasi dan efisiensi proses pemrosesan teks.","## Ringkasan
+Jurnal ini membahas tentang penerapan metode term frequency-inverse document frequency (TF-IDF) dalam pemrosesan teks, khususnya dalam proses stopword removal dan stemming. Jurnal ini juga mencakup penjelasan tentang algoritma stemming Nazief dan adanya tahap filtering stopword.
+
+### Research Gap per Jurnal
+- **054_amrizal_2018_penerapan_metode_term_frequenc.pdf**
+  - Jurnal ini hanya fokus pada implementasi TF-IDF tanpa mendiskusikan efeknya secara spesifik pada proses stopword removal dan stemming. Selain itu, penelitian yang lebih mendalam tentang efisiensi dan akurasi algoritma TF-IDF dalam konteks pemrosesan teks masih kurang.
+
+### Research Gap Lintas Jurnal
+- Ada penelitian yang lebih mendalam tentang efektivitas algoritma TF-IDF dalam pemrosesan teks, terutama dalam konteks stopword removal dan stemming.
+- Penelitian yang lebih banyak mengkaji dampak implementasi TF-IDF pada performa sistem pemroses teks, seperti keakuratan pencarian dan relevansi hasil.
+- Studi yang lebih mendalam tentang penggunaan algoritma stemming lainnya selain algoritma Nazief, serta perbandingan antara algoritma tersebut.
+
+### Saran Penelitian Lanjutan
+1. **Penelitian yang Lebih Mendalam tentang Algoritma TF-IDF:** Diperlukan penelitian yang lebih mendalam tentang bagaimana implementasi TF-IDF dapat meningkatkan performa sistem pemroses teks, terutama dalam konteks stopword removal dan stemming.
+2. **Perbandingan Antara Algoritma Stemming:** Perlu dilakukan perbandingan antara algoritma stemming Nazief dengan algoritma stemming lainnya untuk menentukan efisiensi dan akurasi yang lebih baik.
+3. **Pengembangan Algoritma Stemming:** Pengembangan algoritma stemming baru yang lebih canggih dan efisien untuk meningkatkan kualitas pemroses teks.",,,,,,
+073_rofiqi_2019_implementasi_term_frequency_in_e2,Analisis celah penelitian (research gap) pada jurnal berikut.,073_rofiqi_2019_implementasi_term_frequency_in.pdf,"## Ringkasan
+Jurnal ini membahas implementasi term frequency dan inverse document frequency dalam sistem pemrosesan teks menggunakan metode stemming. Topik utamanya adalah pemrosesan teks menggunakan teknik stemming dan perhitungan TF-IDF.
+
+### Research Gap per Jurnal
+- **073_rofiqi_2019_implementasi_term_frequency_in.pdf**: Keterbatasan dalam pemrosesan teks menggunakan stemming, khususnya dalam pemrosesan imbuhan bahasa Indonesia yang kompleks.
+
+### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang lebih mendalam tentang pemrosesan imbuhan bahasa Indonesia menggunakan stemming. Selain itu, masih kurangnya penelitian tentang efektivitas stemming dalam pemrosesan teks secara umum, terutama dalam pemrosesan teks bahasa Indonesia yang memiliki struktur imbuhan yang kompleks.
+
+### Saran Penelitian Lanjutan
+1. Penelitian lebih lanjut tentang pemrosesan imbuhan bahasa Indonesia menggunakan stemming, termasuk pengembangan algoritma stemming yang lebih canggih untuk bahasa Indonesia.
+2. Studi kasus yang lebih mendalam tentang dampak stemming pada pemrosesan teks bahasa Indonesia, termasuk pengujian efektivitas stemming dalam berbagai aplikasi pemrosesan teks.
+3. Penelitian yang mencakup pemrosesan teks secara umum menggunakan stemming, termasuk pemrosesan teks dalam berbagai bahasa lainnya yang memiliki struktur imbuhan yang kompleks.","## Ringkasan
+Jurnal ini membahas implementasi term frequency dan inverse document frequency dalam sistem pemroses teks. Metode stopword, stemming, dan perhitungan TF-IDF disajikan secara detail.
+
+### Research Gap per Jurnal
+- **073_rofiqi_2019_implementasi_term_frequency_in.pdf**: Keterbatasan dalam pemroses teks yang lebih kompleks, seperti penggunaan imbuhan yang kompleks dalam bahasa Indonesia.
+
+### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang lebih mendalam tentang penggunaan imbuhan dalam bahasa Indonesia dalam sistem pemroses teks. Selain itu, masih kurangnya penelitian tentang efisiensi dan keakuratan sistem pemroses teks yang menggunakan teknik stemming dan term frequency inverse document frequency.
+
+### Saran Penelitian Lanjutan
+1. **Penelitian yang Lebih Mendalam tentang Imbuhan**: Perlu dilakukan penelitian lebih lanjut tentang bagaimana cara mengenali dan mengatasi imbuhan dalam bahasa Indonesia.
+2. **Pemroses Teks yang Lebih Efisien**: Perlu dikembangkan sistem pemroses teks yang dapat memproses teks dengan lebih efisien, baik dalam pengenalan imbuhan maupun dalam proses stemming.
+3. **Perbandingan Teknik Pengenalan Imbuhan**: Perlu dilakukan perbandingan antara berbagai teknik pengenalan imbuhan untuk menentukan teknik yang paling efektif dalam sistem pemroses teks.",,,,,,
+073_rofiqi_2019_implementasi_term_frequency_in_e1,Apa saja research gap yang dapat ditemukan dari jurnal-jurnal ini?,073_rofiqi_2019_implementasi_term_frequency_in.pdf,"## Ringkasan
+Jurnal ini membahas implementasi term frequency dan inverse document frequency dalam sistem pemrosesan teks menggunakan metode stemming.
+## Research Gap per Jurnal
+- **073_rofiqi_2019_implementasi_term_frequency_in.pdf**: Tidak disebutkan keterbatasan spesifik dalam penelitian ini.
+## Research Gap Lintas Jurnal
+- Penggunaan stemming dalam pemrosesan teks masih kurang dipelajari secara mendalam.
+- Implementasi term frequency dan inverse document frequency belum mencakup semua jenis imbuhan dalam bahasa Indonesia.
+- Studi lebih lanjut diperlukan untuk membandingkan efektivitas stemming dengan metode lain dalam pemrosesan teks.
+- Perhitungan term frequency inverse document frequency belum mencakup semua dokumen yang relevan.
+## Saran Penelitian Lanjutan
+1. Menganalisis lebih lanjut tentang penggunaan stemming dalam pemrosesan teks, termasuk pengujian efektivitasnya dengan metode lain.
+2. Membuat studi yang lebih luas tentang imbuhan dalam bahasa Indonesia, termasuk pengujian efektivitas stemming terhadap imbuhan tersebut.
+3. Melakukan perbandingan antara stemming dengan metode lain dalam pemrosesan teks, serta membandingkan hasilnya dengan term frequency inverse document frequency.","## Ringkasan
+Jurnal ini membahas implementasi term frequency dan inverse document frequency dalam analisis teks menggunakan metode stemming.
+## Research Gap per Jurnal
+- **073_rofiqi_2019_implementasi_term_frequency_in.pdf**
+  - Metode stemming yang digunakan belum mencakup semua jenis imbuhan dalam bahasa Indonesia.
+  - Pemilihan stopword masih kurang spesifik dan dapat dipertanyakan relevansinya.
+  - Implementasi term frequency dan inverse document frequency belum mencakup semua jenis dokumen.
+## Research Gap Lintas Jurnal
+- Terdapat variasi dalam pemilihan stopword antara jurnal-jurnal.
+- Implementasi term frequency dan inverse document frequency belum mencakup semua jenis dokumen.
+- Metode stemming yang digunakan belum mencakup semua jenis imbuhan dalam bahasa Indonesia.
+## Saran Penelitian Lanjutan
+1. Pelajari lebih lanjut tentang pemilihan stopword yang relevan dengan konten dokumen.
+2. Perlu dikembangkan algoritma stemming yang dapat membedakan antara imbuhan dan kata dasar dengan lebih baik.
+3. Perlu dilakukan penelitian lebih lanjut untuk memastikan efektivitas implementasi term frequency dan inverse document frequency pada berbagai jenis dokumen.",,,,,,
+145_rahmawati_2023_implementasi_metode_naive_baye_e3,Berikan saran penelitian lanjutan berdasarkan temuan dan keterbatasan pada jurnal-jurnal ini.,145_rahmawati_2023_implementasi_metode_naive_baye.pdf; 30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf,"## Ringkasan
+Penelitian ini menggunakan metode TF-IDF dan SMOTE untuk mengatasi imbangan data minority dalam dataset ulasan aplikasi e-commerce Tokopedia. Tujuannya adalah untuk mengklasifikasikan ulasan menjadi kategori yang relevan dengan keahlian dan minat pengguna.
+
+## Research Gap per Jurnal
+- **145_rahmawati_2023_implementasi_metode_naive_baye.pdf**: Penelitian ini hanya fokus pada penggunaan TF-IDF dan SMOTE untuk mengatasi imbangan data minority. Namun, penelitian lain mungkin mencoba pemrosesan lebih lanjut seperti pengenalan lokasi URL dan stemming.
+- **30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf**: Penelitian ini lebih fokus pada penggunaan algoritma TF-IDF dan Cosine Similarity dalam sistem rekomendasi lowongan pekerjaan. Namun, penelitian lain mungkin mencoba penggunaan algoritma TF-IDF dan SMOTE dalam pengolahan data e-commerce.
+
+## Research Gap Lintas Jurnal
+1. Penelitian yang lebih luas tentang penggunaan algoritma TF-IDF dan SMOTE dalam pengolahan data e-commerce, termasuk pemrosesan URL dan stemming.
+2. Studi yang lebih mendalam tentang penggunaan algoritma TF-IDF dan Cosine Similarity dalam sistem rekomendasi lowongan pekerjaan.
+3. Analisis komparatif antara penggunaan algoritma TF-IDF dan SMOTE dalam pengolahan data e-commerce dan sistem rekomendasi lowongan pekerjaan.
+
+## Saran Penelitian Lanjutan
+1. Penelitian dapat dilakukan untuk membandingkan efektivitas algoritma TF-IDF dan SMOTE dalam pengolahan data e-commerce dengan sistem rekomendasi lowongan pekerjaan.
+2. Studi dapat dilakukan untuk mempelajari bagaimana pemrosesan URL dan stemming dapat meningkatkan akurasi prediksi dalam kedua konteks.
+3. Penelitian dapat dilakukan untuk membandingkan dampak penggunaan algoritma TF-IDF dan SMOTE dalam pengolahan data e-commerce dan sistem rekomendasi lowongan pekerjaan.","## Ringkasan
+Penelitian ini menggunakan metode TF-IDF dan SMOTE untuk mengatasi imbangan data minority dalam dataset ulasan aplikasi e-commerce Tokopedia. Tujuannya adalah untuk mengklasifikasikan ulasan menjadi kategori yang relevan dengan kriteria tertentu.
+
+## Research Gap per Jurnal
+- **145_rahmawati_2023_implementasi_metode_naive_baye.pdf**: Artikel ini hanya menjelaskan implementasi TF-IDF dan SMOTE tanpa mendiskusikan detail penggunaan kedua metode tersebut. Penelitian ini juga tidak mencakup pembandingan hasil penggunaan kedua metode.
+- **30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf**: Artikel ini lebih fokus pada pemahaman dasar TF-IDF dan Cosine Similarity, serta bagaimana kedua algoritma tersebut digabungkan dalam sistem rekomendasi. Artikel ini juga tidak menjelaskan implementasi spesifik TF-IDF dan SMOTE dalam konteks ulasan aplikasi e-commerce.
+
+## Research Gap Lintas Jurnal
+- **Penggunaan TF-IDF dan SMOTE**: Meskipun penelitian telah menggunakan TF-IDF dan SMOTE, penelitian lain mungkin lebih mendalam dalam pemilihan parameter dan penggunaan kombinasi kedua metode tersebut.
+- **Implementasi TF-IDF dan SMOTE**: Artikel lain mungkin lebih spesifik dalam penjelasan implementasi TF-IDF dan SMOTE, termasuk penggunaan perintah Python seperti `TfidfVectorizer` dan `SMOTE()`.
+- **Pembandingan hasil**: Artikel lain mungkin lebih fokus pada pembandingan hasil penggunaan TF-IDF dan SMOTE, termasuk analisis statistik untuk menentukan metode mana yang lebih efektif.
+
+## Saran Penelitian Lanjutan
+1. **Pembahasan Spesifik**: Penelitian lanjutan dapat membahas spesifik implementasi TF-IDF dan SMOTE, termasuk penggunaan perintah Python seperti `TfidfVectorizer` dan `SMOTE()` dan penggunaan parameter yang optimal.
+2. **Pembandingan Hasil**: Penelitian lanjutan dapat melakukan pembandingan hasil penggunaan TF-IDF dan SMOTE, termasuk analisis statistik untuk menentukan metode mana yang lebih efektif.
+3. **Pembaruan Kriteria Klasifikasi**: Penelitian lanjutan dapat mempertimbangkan pembaruan kriteria klasifikasi untuk meningkatkan akurasi prediksi. Misalnya, penambahan fitur tambahan atau penggunaan algoritma klasifikasi lainnya.",,,,,,
+069_atmaja_2023_penerapan_metode_prototype_pad_e2,Rangkum metode yang digunakan pada setiap jurnal beserta dataset atau objek penelitiannya.,069_atmaja_2023_penerapan_metode_prototype_pad.pdf,"## Ringkasan
+Jurnal ini membahas tentang pengujian sistem informasi pengaduan masyarakat menggunakan metode prototype. Tujuannya adalah untuk merancang sistem informasi awal tanpa perlu mengulang kesalahan dalam tahap pengkodean.
+
+### Dataset atau Objek Penelitiannya
+- Pengaduan pengguna yang sudah dilakukan
+- Detail pengaduan pengguna yang sudah dilakukan
+- Komentar pengaduan pengguna yang sudah dilakukan
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan oleh pengguna
+- Komentar pengaduan yang dilakukan oleh pengguna
+- Pengaduan yang dilakukan oleh pengguna
+- Detail pengaduan yang dilakukan","## Ringkasan
+Jurnal ini membahas tentang pengujian sistem informasi pengaduan masyarakat menggunakan metode prototype. Tujuannya adalah untuk merancang sistem informasi awal tanpa perlu mengulang kesalahan pada tahap pengkodean.
+
+### Dataset dan Objek Penelitiannya
+Dataset yang digunakan adalah pengaduan pengguna yang telah dilakukan dan diharapkan sistem menampilkan valid detail dari pengaduan pengguna. Objek penelitiannya adalah sistem informasi pengaduan masyarakat yang dirancang menggunakan metode prototype.
+
+### Research Gap per Jurnal
+- **069_atmaja_2023_penerapan_metode_prototype_pad.pdf**: Keterbatasan dalam pengaduan pengguna yang belum diteliti secara mendalam, termasuk cara kerja sistem dalam menampilkan detail pengaduan pengguna.
+
+### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah fokus pada pengaduan pengguna dan cara kerja sistem dalam menampilkan detail pengaduan pengguna. Meskipun banyak jurnal yang membahas tentang sistem informasi pengaduan, jarang yang fokus pada aspek detail pengaduan pengguna.
+
+### Saran Penelitian Lanjutan
+1. **Penelitian lebih lanjut tentang pengaduan pengguna**: Perlu dilakukan penelitian lebih lanjut tentang cara kerja sistem dalam menampilkan detail pengaduan pengguna.
+2. **Peningkatan kualitas sistem**: Perlu ditingkatkan kualitas sistem informasi pengaduan masyarakat untuk meningkatkan efektivitas pengaduan.
+3. **Analisis penggunaan sistem**: Perlu dilakukan analisis penggunaan sistem informasi pengaduan masyarakat untuk memahami bagaimana pengguna menggunakan sistem tersebut.",,,,,,
+30_hersianty_2025_penerapan_algoritma_tf_idf_dan_e1,Analisis celah penelitian (research gap) pada jurnal berikut.,30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf,"## Ringkasan
+Dokumen ini membahas tentang implementasi algoritma TF-IDF dan Cosine Similarity dalam pemrosesan teks untuk rekomendasi lowongan pekerjaan berdasarkan keahlian pencari kerja.
+
+### Research Gap per Jurnal
+- **30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf**: Keterbatasan dalam penelitian yang lebih mendalam tentang efektivitas algoritma TF-IDF dan Cosine Similarity dalam pemrosesan teks untuk rekomendasi lowongan pekerjaan. Selain itu, penelitian juga perlu lebih fokus pada pemahaman keahlian pencari kerja secara spesifik.
+
+### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang lebih mendalam tentang implementasi algoritma TF-IDF dan Cosine Similarity dalam konteks rekomendasi lowongan pekerjaan. Selain itu, penelitian juga perlu lebih fokus pada pemahaman keahlian pencari kerja secara spesifik.
+
+### Saran Penelitian Lanjutan
+1. Penelitian lebih lanjut dapat dilakukan untuk membandingkan efektivitas algoritma TF-IDF dan Cosine Similarity dalam pemrosesan teks untuk rekomendasi lowongan pekerjaan.
+2. Studi lebih lanjut dapat dilakukan untuk memahami keahlian pencari kerja secara spesifik, yang dapat meningkatkan relevansi rekomendasi lowongan pekerjaan.
+3. Pengembangan algoritma yang lebih canggih dapat dilakukan untuk memperbaiki hasil rekomendasi lowongan pekerjaan, sehingga lebih akurat dan spesifik.","## Ringkasan
+Dokumen ini membahas tentang penerapan algoritma TF-IDF dan Cosine Similarity dalam pemrosesan dan rekomendasi lowongan pekerjaan berdasarkan keahlian pencari kerja.
+
+### Research Gap per Jurnal
+- **30_hersianty_2025_penerapan_algoritma_tf_idf_dan.pdf**: Keterbatasan penelitian yang lebih mendalam tentang efektivitas algoritma TF-IDF dan Cosine Similarity dalam pemrosesan data keahlian pencari kerja dan rekomendasi lowongan pekerjaan.
+
+### Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang lebih mendalam tentang implementasi algoritma TF-IDF dan Cosine Similarity dalam pemrosesan data keahlian pencari kerja dan rekomendasi lowongan pekerjaan. Selain itu, juga diperlukan penelitian yang lebih mendalam tentang bagaimana algoritma ini dapat dikembangkan untuk meningkatkan relevansi rekomendasi lowongan pekerjaan.
+
+### Saran Penelitian Lanjutan
+1. **Penelitian yang Lebih Mendalam**: Perlu dilakukan penelitian yang lebih mendalam tentang implementasi algoritma TF-IDF dan Cosine Similarity dalam pemrosesan data keahlian pencari kerja dan rekomendasi lowongan pekerjaan.
+2. **Pembandingan Algoritma**: Perlu dilakukan pembandingan antara algoritma TF-IDF dan Cosine Similarity untuk menentukan algoritma mana yang lebih efektif dalam pemrosesan data keahlian pencari kerja dan rekomendasi lowongan pekerjaan.
+3. **Optimasi Algoritma**: Perlu dilakukan optimasi algoritma untuk meningkatkan relevansi rekomendasi lowongan pekerjaan dan mempercepat proses pemrosesannya.",,,,,,
+068_casro_2020_rancang_bangun_aplikasi_pengad_e0,Apa saja research gap yang dapat ditemukan dari jurnal-jurnal ini?,068_casro_2020_rancang_bangun_aplikasi_pengad.pdf,"## Ringkasan
+Jurnal ini membahas tentang rancangan dan pembangunan aplikasi pengaduan pelanggan berbasis web menggunakan framework CodeIgniter di Indotechno Purwokerto. Aplikasi tersebut dirancang untuk meningkatkan efisiensi pelayanan dan pengolahan data keluhan pelanggan.
+
+## Research Gap per Jurnal
+- **068_casro_2020_rancang_bangun_aplikasi_pengad.pdf**: Keterbatasan pengaduan pelanggan yang hanya dapat dilayani pada jam operasional perusahaan, serta tidak adanya integrasi antar komputer karyawan yang bertugas melayani pengaduan.
+- **[lainnya]**: Informasi dari jurnal-jurnal lain tidak ditemukan pada dokumen.
+
+## Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya peningkatan teknologi yang dapat memfasilitasi pengaduan pelanggan di luar jam operasional perusahaan. Selain itu, juga ada peningkatan integrasi antar komputer karyawan yang dapat memudahkan proses pengolahan data keluhan pelanggan.
+
+## Saran Penelitian Lanjutan
+1. **Peningkatan Teknologi**: Menerapkan teknologi real-time dan cloud computing untuk memfasilitasi pengaduan pelanggan di luar jam operasional perusahaan.
+2. **Integrasi Antar Komputer Karyawan**: Membuat sistem interaktif yang memudahkan komputer-karyawan dalam melakukan pengolahan data keluhan pelanggan.
+3. **Peningkatan Efisiensi Pelayanan**: Menerapkan metode analisis prediktif untuk memprediksi jumlah pengaduan pelanggan sehingga pelayanan dapat lebih efisien.","## Ringkasan
+Jurnal ini membahas tentang rancangan dan pembangunan aplikasi pengaduan pelanggan berbasis web menggunakan framework CodeIgniter di perusahaan Indotechno Purwokerto.
+## Research Gap per Jurnal
+- **068_casro_2020_rancang_bangun_aplikasi_pengad.pdf**: Keterbatasan pengolahan data keluhan pelanggan yang hanya dilakukan secara manual dan tidak terintegrasi antara staf yang melayani pengaduan.
+## Research Gap Lintas Jurnal
+Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya penelitian yang lebih mendalam tentang pengolahan data keluhan pelanggan yang tidak hanya berfokus pada implementasi teknologi tetapi juga mempertimbangkan aspek-aspek lain seperti manajemen data, keamanan, dan efisiensi operasional.
+## Saran Penelitian Lanjutan
+1. Penelitian lebih lanjut tentang pengolahan data keluhan pelanggan yang lebih kompleks, termasuk manajemen data, keamanan, dan efisiensi operasional.
+2. Studi kasus lebih banyak untuk memperoleh pemahaman yang lebih mendalam tentang implementasi teknologi dalam pengolahan data keluhan pelanggan.
+3. Evaluasi dampak teknologi yang digunakan terhadap pelayanan pelanggan dan pengolahan data keluhan pelanggan.",,,,,,
+093_luhur_2020_implementasi_machine_learning_e1,Rangkum metode yang digunakan pada setiap jurnal beserta dataset atau objek penelitiannya.,093_luhur_2020_implementasi_machine_learning.pdf; 40_huda_2021_implementasi_natural_language.pdf,"## Ringkasan
+Penelitian pertama menggunakan metode Content-Based Filtering untuk menentukan rekomendasi musik berdasarkan riwayat pendengaran user. Penelitian kedua menggunakan metode Natural Language Processing (NLP) untuk mentransformasikan kalimat pencarian lokasi menjadi query spasial SQL.
+
+## Dataset atau Objek Penelitiannya
+- **093_luhur_2020_implementasi_machine_learning.pdf**: Data lagu sekitar 11.000 data lagu.
+- **40_huda_2021_implementasi_natural_language.pdf**: Data kalimat pencarian lokasi dalam Bahasa Indonesia.
+
+## Research Gap per Jurnal
+- **093_luhur_2020_implementasi_machine_learning.pdf**:
+  - Nilai recall yang rendah (0,200), meskipun sistem dapat berjalan dengan data yang belum begitu besar.
+  - Performa sistem masih kurang baik, dengan rata-rata similarity score per user hanya 0,8.
+  - Potensi peningkatan dengan penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu.
+
+- **40_huda_2021_implementasi_natural_language.pdf**:
+  - Kelemahan dalam identifikasi kata terkait nama lokasi oleh POS Tagger dan NER Tagger.
+  - Kesalahan dalam penyusunan query karena identifikasi kata yang salah.
+  - Potensi peningkatan dengan penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu.
+
+## Research Gap Lintas Jurnal
+- Kedua penelitian mengabaikan penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu untuk meningkatkan performa sistem.
+- Penelitian pertama belum mencakup penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu, sementara penelitian kedua belum mencakup penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu.
+
+## Saran Penelitian Lanjutan
+1. Penelitian lanjut dapat memperluas penggunaan atribut tambahan seperti lirik lagu atau ekstraksi nada dari lagu untuk meningkatkan performa sistem.
+2. Penelitian lanjut dapat memperbaiki kelemahan dalam identifikasi kata oleh POS Tagger dan NER Tagger dengan penggunaan teknologi lebih canggih.
+3. Penelitian lanjut dapat membandingkan hasil antara metode Content-Based Filtering dan Natural Language Processing untuk menentukan metode yang lebih efektif.","## Ringkasan
+Penelitian pertama fokus pada implementasi machine learning dalam sistem rekomendasi musik menggunakan metode content-based filtering. Penelitian kedua fokus pada implementasi Natural Language Processing (NLP) untuk sistem pencarian lokasi berbasis NLP.
+
+### Dataset
+- **093_luhur_2020_implementasi_machine_learning.pdf**: Data lagu dengan riwayat pendengaran terbanyak, sekitar 11.000 data lagu.
+- **40_huda_2021_implementasi_natural_language.pdf**: Data kalimat pencarian lokasi dalam Bahasa Indonesia.
+
+### Metode
+- **093_luhur_2020_implementasi_machine_learning.pdf**:
+  - **Metode**: Content-Based Filtering
+  - **Dataset**: Data lagu dengan riwayat pendengaran terbanyak
+  - **Hasil**: Sistem dapat berjalan dengan performa yang belum bisa dibilang baik, dengan rata-rata similarity score per user mencapai 0,8.
+
+- **40_huda_2021_implementasi_natural_language.pdf**:
+  - **Metode**: Natural Language Processing (NLP)
+  - **Dataset**: Data kalimat pencarian lokasi dalam Bahasa Indonesia
+  - **Hasil**: Sistem dapat menerima pola kalimat pencarian lokasi dengan paling banyak dua predikat spasial, dengan precision 0,97 dan recall 0,91.
+
+### Research Gap per Jurnal
+- **093_luhur_2020_implementasi_machine_learning.pdf**:
+  - **[093_luhur_2020_implementasi_machine_learning.pdf]**: Keterbatasan dalam penentuan rekomendasi lagu yang belum mencakup semua atribut lagu, sehingga performa sistem masih kurang baik.
+  
+- **40_huda_2021_implementasi_natural_language.pdf**:
+  - **[40_huda_2021_implementasi_natural_language.pdf]**: Keterbatasan dalam penentuan lokasi berdasarkan kalimat pencarian yang belum mencakup semua jenis kalimat, sehingga performa sistem masih kurang maksimal.
+
+### Research Gap Lintas Jurnal
+- Celah yang tampak ketika jurnal-jurnal dibandingkan adalah adanya peningkatan performa sistem rekomendasi lagu dan pencarian lokasi berbasis NLP. Meskipun kedua penelitian menggunakan NLP, performa sistem dalam penentuan rekomendasi lagu dan lokasi masih terbatas.
+
+### Saran Penelitian Lanjutan
+1. **Peningkatan Performa Sistem**: Diperlukan penambahan atribut lagu lainnya untuk meningkatkan performa sistem rekomendasi lagu.
+2. **Peningkatan Keakuratan Pencarian Lokasi**: Diperlukan penambahan jenis kalimat pencarian untuk meningkatkan keakuratan sistem pencarian lokasi berbasis NLP.
+3. **Analisis Komparatif**: Diperlukan analisis komparatif antara metode content-based filtering dan NLP untuk menentukan metode yang lebih efektif dalam penentuan rekomendasi lagu dan lokasi.",,,,,,
